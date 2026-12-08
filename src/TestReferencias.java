@@ -53,7 +53,7 @@ public class TestReferencias {
         try {
             c.getContenido();
         } catch (NullPointerException e) {
-            System.out.println("Se ha producido una NullPointerException");
+            System.out.println("Se ha producido un error durante la ejecución");
         }
 
         /*
